@@ -1,4 +1,4 @@
-put .env.example in .env and fill in the values
+put .env.example in .env and fill in the values in server/.env only no need for client
 
 node 20 or higher is required
 
