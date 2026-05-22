@@ -13,6 +13,4 @@ npm run dev
 the server will be running on http://localhost:3001
 the client will be running on http://localhost:5173
 
-to build the client, run:
-
 ```
